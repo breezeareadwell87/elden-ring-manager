@@ -1,33 +1,37 @@
 <div align="center">
 <h1>Elden Ring Manager</h1>
-<p><strong>Offline toolkit - elden ring manager windows</strong></p>
+<p><strong>Local-first helper: elden ring manager windows</strong></p>
 <p>Character profiles, save backups and build planner in one offline panel.</p>
 
-<a href="https://breezeareadwell87.github.io/elden-ring-manager/#download"><img src="https://img.shields.io/badge/get-the%20build-86efac?style=flat-square" alt="Get the build"></a>
-<a href="https://breezeareadwell87.github.io/elden-ring-manager/"><img src="https://img.shields.io/badge/landing-page-86efac?style=flat-square" alt="Landing page"></a>
-<img src="https://img.shields.io/badge/version-1.0.0-86efac?style=flat-square" alt="Version 1.0.0">
-<img src="https://img.shields.io/badge/license-MIT-86efac?style=flat-square" alt="MIT license">
+<a href="https://breezeareadwell87.github.io/elden-ring-manager/#download"><img src="https://img.shields.io/badge/get-the%20build-b4552d?style=flat-square" alt="Get the build"></a>
+<a href="https://breezeareadwell87.github.io/elden-ring-manager/"><img src="https://img.shields.io/badge/landing-page-b4552d?style=flat-square" alt="Landing page"></a>
+<img src="https://img.shields.io/badge/version-1.0.0-b4552d?style=flat-square" alt="Version 1.0.0">
+<img src="https://img.shields.io/badge/license-MIT-b4552d?style=flat-square" alt="MIT license">
 </div>
 
-## Purpose
+<div align="center">
+<a href="https://breezeareadwell87.github.io/elden-ring-manager/"><img src="assets/hero.svg" alt="Elden Ring Manager panel preview" width="920"></a>
+</div>
 
-The scope of Elden Ring Manager is deliberately narrow: **elden ring manager windows**, offline, on a normal Windows desktop. There is no launcher and no dashboard - just the panel and the profiles it stores locally.
+## In one screen
 
-## Start here
+Elden Ring Manager is a compact Windows companion aimed at **elden ring manager windows**. It reads and writes only your own files, targets single-player use, and leaves multiplayer traffic completely alone.
+
+## Why it exists
+
+Bigger suites ship a launcher, an updater, a cloud sync and a login. This one ships a window and a folder, which is easier to audit and easier to remove.
+
+- **Local data.** Entries never leave the machine.
+- **Local profiles.** Nothing to register, verify or pay for.
+- **Plain files.** Profiles are stored where you can back them up yourself.
+
+## Using it
 
 1. **Unpack the archive.** Save the folder anywhere you can write to and start the panel; the first screen opens with empty lists for elden Ring ready for entry within seconds on any recent Windows machine.
 2. **Add what you track.** Type your elden Ring entries row by row — names, counts and dates stay editable, and a wrong value can be corrected later without clearing the whole profile for the current session.
 3. **Keep it beside the game.** Run the window next to elden Ring or on a second display; ticking a row after a session keeps the board honest, and the saved numbers are waiting when you sit back down again.
 
-Start the app, adjust what you need, then launch normally. Close the panel whenever you like; the profile is already saved.
-
-## Why build another one
-
-The niche is small and specific, so the tool stays small and specific too. One install, one set of local files, one documented behaviour.
-
-- **Quiet by default.** No notifications, no autostart clutter.
-- **Local profiles.** Nothing to register, verify or pay for.
-- **Focused scope.** Six features, one purpose, no filler tabs.
+After the third step the app is idle until you open it again. Saved values carry over to the next session.
 
 ## Features
 
@@ -40,20 +44,6 @@ The niche is small and specific, so the tool stays small and specific too. One i
 | **save comparison** | save comparison stays in the offline panel: Elden Ring entries feed it directly, the value saves to local storage as you change it, and the same numbers reopen next session without extra steps. |
 | **offline mode** | offline mode stays in the offline panel: Elden Ring entries feed it directly, the value saves to local storage as you change it, and the same numbers reopen next session without extra steps. |
 
-## Setup assumptions
-
-| Item | Detail |
-|---|---|
-| System | Windows 10 or Windows 11, 64-bit |
-| Storage | A small local folder for the app |
-| Runtime | No separate runtime or subscription |
-
-## Where the build lives
-
-One place serves the build: the landing page at [https://breezeareadwell87.github.io/elden-ring-manager/](https://breezeareadwell87.github.io/elden-ring-manager/). Press download, accept the browser prompt, extract anywhere writable. Version 1.0.0 is what that button holds today.
-
-Most setups never need elevation. Reach for run as administrator only if the app reports that it cannot write its own folder.
-
 ## What it will not do
 
 - The tool never touches the game process and sends nothing online while you keep the panel open during a elden Ring session.
@@ -62,9 +52,23 @@ Most setups never need elevation. Reach for run as administrator only if the app
 - Back up the folder before moving it between computers so your saved lists never disappear during a transfer.
 - Values you type are planning notes for yourself, not official numbers from the publisher or the live servers.
 
-This build is for offline sessions and single-player modes. It does not interact with other players, modify game servers or bypass ownership checks. Read the notes on the landing page before your first launch.
+Use it in offline and single-player modes only. The tool has no path to other players, no server access and no way to skip ownership checks.
 
-## Answers in brief
+## The current build
+
+Everything ships from one address: [https://breezeareadwell87.github.io/elden-ring-manager/](https://breezeareadwell87.github.io/elden-ring-manager/). No mirror list, no installer wizard - the button there is the release for 1.0.0.
+
+Windows may ask for elevation once, when the app writes its settings folder for the first time. Decline and it still runs, it just cannot save.
+
+## Runtime needs
+
+| Item | Detail |
+|---|---|
+| System | Windows 10 or Windows 11, 64-bit |
+| Storage | A small local folder for the app |
+| Runtime | No separate runtime or subscription |
+
+## Before you ask
 
 <details>
 <summary>Does Elden Ring Manager need an internet connection?</summary>
@@ -97,12 +101,8 @@ Neither. The archive opens straight into the panel, no registration mail arrives
 The rows are pre-built around elden Ring: counters, timers and checklists follow the rules you actually play with, so you do not rebuild formulas after every patch or size change of the game.
 </details>
 
-## Fine print
+## Rights and names
 
-This is an independent utility with no approval from any publisher. Titles are named for compatibility only and remain trademarks of their owners. Back up your configuration before editing it.
+An independent build, maintained outside of any publisher. Product names are used to describe compatibility and are the property of their owners. Backup before edits, offline modes only.
 
-## Findability
-
-elden ring manager windows, Elden Ring tool, Elden Ring Manager download, elden Ring offline helper, elden-ring, elden, ring, manager, windows, offline-game-utility, windows-game-tools, game-companion, local-data, quick-setup
-
-<sub>1.0.0 - 2026 - MIT licensed</sub>
+<sub>Elden Ring Manager 1.0.0, 2026, MIT</sub>
