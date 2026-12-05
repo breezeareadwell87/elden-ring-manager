@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://breezeareadwell87.github.io/elden-ring-manager/"><img src="assets/hero.svg" alt="Elden Ring Manager panel preview" width="920"></a>
+<a href="https://breezeareadwell87.github.io/elden-ring-manager/"><img src="assets/hero.svg" alt="Elden Ring Manager preview banner" width="920"></a>
 </div>
 
 ## In one screen
@@ -71,34 +71,24 @@ Windows may ask for elevation once, when the app writes its settings folder for 
 ## Before you ask
 
 <details>
-<summary>Does Elden Ring Manager need an internet connection?</summary>
+<summary>Which Elden Ring version does this work with?</summary>
 
-No. Every list, counter and note is written to a small folder on the machine you use, so elden Ring sessions keep working fully offline. A newer build is fetched only when you choose to download it.
+The panel is not wired into the Elden Ring binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Can it see or change my game files?</summary>
+<summary>Will Elden Ring online protection notice Elden Ring Manager?</summary>
 
-It does not read or modify the Elden Ring directory at all. You type the values you care about, and the tool stores them beside itself, so a fresh install of the game stays untouched and safe on disk.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Elden Ring files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Will my data survive a restart?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Yes. Entries are saved the moment you type them and reload when the panel opens, so closing the window or rebooting the PC never clears your work. Older notes stay readable for later comparison.
+Everything lives in a data folder next to Elden Ring Manager itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>Does it run on Windows 11?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-Both Windows 10 and Windows 11 in 64-bit mode run the build without extra components. Any recent machine with a display and a keyboard is enough; there is no GPU demand and no background service.
-</details>
-<details>
-<summary>Do I need an account or a licence key?</summary>
-
-Neither. The archive opens straight into the panel, no registration mail arrives, and no licence dialog interrupts a session. All records remain on your own storage exactly where you keep them.
-</details>
-<details>
-<summary>How is this different from a spreadsheet?</summary>
-
-The rows are pre-built around elden Ring: counters, timers and checklists follow the rules you actually play with, so you do not rebuild formulas after every patch or size change of the game.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Rights and names
